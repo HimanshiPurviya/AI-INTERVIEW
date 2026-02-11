@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interview (Python 3.11)
 
 A minimal, fully working re‑implementation of the AI interview simulator in **Python 3.11** with:
@@ -49,3 +50,6 @@ These are sent with each answer as `metrics`.
 
 ## License
 MIT
+=======
+# AI-INTERVIEW
+>>>>>>> 798e494ec0d8864ea0dad2cdf5535cd7bc90372e
