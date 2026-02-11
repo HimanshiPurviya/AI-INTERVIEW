@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Interview Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="center-heading">AI Interview Prep💻</h1>
+
+
+    <section id="start">
+      <h2>Start Session</h2>
+      <input id="name" placeholder="Your name" />
+      <input id="role" placeholder="Target role (e.g., SDE-1)" />
+      <select id="seniority">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+      <button id="startBtn">Start</button>
+      <pre id="sessionInfo"></pre>
+    </section>
+
+    <section id="code">
+      <h2>Upload Code</h2>
+      <textarea id="codeText" placeholder="Paste your Python code here" rows="10"></textarea>
+      <button id="uploadCodeBtn" disabled>Analyze & Generate Questions</button>
+    </section>
+
+    <section id="interview">
+      <h2>Interview</h2>
+      <div id="videoWrap">
+        <video id="cam" autoplay playsinline></video>
+        <canvas id="overlay"></canvas>
+      </div>
+      <div class="question">
+        <h3 id="qText">—</h3>
+        <textarea id="answer" rows="6" placeholder="Type your answer"></textarea>
+        <div class="controls">
+          <button id="recBtn">🎙️ Start/Stop Speech</button>
+          <button id="nextBtn">Submit & Next</button>
+        </div>
+      </div>
+      <pre id="log"></pre>
+    </section>
+
+    <section id="profile">
+      <h2>Interview Profile</h2>
+      <pre id="profileOut"></pre>
+    </section>
+  </div>
+
+  <script>
+    const API = 'http://localhost:8000';
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

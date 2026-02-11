@@ -1,0 +1,120 @@
+/* .center-heading {
+  text-align: center;
+}
+body { 
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 0; padding: 0; background: #0b0f19; color: #e6e9f2; }
+.container { max-width: 900px; margin: 0 auto; padding: 24px; }
+h1 { margin-bottom: 8px; }
+section { background: #12182a; padding: 16px; margin: 16px 0; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+input, select, textarea, button { font-size: 16px; }
+input, select, textarea { width: 100%; margin: 8px 0; padding: 10px; border: 1px solid #2a3759; border-radius: 8px; background: #0f1424; color: #e6e9f2; }
+button { padding: 10px 14px; border: 0; border-radius: 10px; background: #3b82f6; color: white; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+#videoWrap { position: relative; width: 420px; height: 315px; background: #0f1424; display: grid; place-items: center; border: 1px solid #2a3759; border-radius: 10px; margin-bottom: 8px; }
+#cam, #overlay { position: absolute; width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+.controls { display: flex; gap: 10px; margin-top: 8px; }
+pre { white-space: pre-wrap; background: #0f1424; padding: 10px; border-radius: 8px; border: 1px solid #2a3759; } */
+
+
+/* Centered heading */
+.center-heading {
+  text-align: center;
+}
+
+/* Global body style */
+body { 
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  margin: 0;
+  padding: 0;
+  background: #0b0f19;
+  color: #e6e9f2;
+}
+
+/* Page container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Heading style */
+h1 {
+  margin-bottom: 8px;
+}
+
+/* Section boxes */
+section {
+  background: #12182a;
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.25);
+}
+
+/* Form elements */
+input, select, textarea, button {
+  font-size: 16px;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #2a3759;
+  border-radius: 8px;
+  background: #0f1424;
+  color: #e6e9f2;
+}
+
+/* Buttons */
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Video wrapper */
+#videoWrap {
+  position: relative;
+  width: 420px;
+  height: 315px;
+  background: #0f1424;
+  display: grid;
+  place-items: center;
+  border: 1px solid #2a3759;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* Camera & overlay */
+#cam, #overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Control buttons */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* Code blocks */
+pre {
+  white-space: pre-wrap;
+  background: #0f1424;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2a3759;
+}
